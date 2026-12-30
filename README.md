@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [alshlabs/binutils](https://github.com/alshlabs/binutils)**. This repository is no longer maintained and publishes no new releases.
+
 # cargo-xfmt
 
 This project enables the use of unstable Rust formatting options without using nightly Rust
